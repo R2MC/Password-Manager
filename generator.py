@@ -1,7 +1,7 @@
 import secrets
 import string
 
-# generate_password() the while true part was written with AI assistance (Claude), disclosed per course policy.
+# generate_password() the (while true) part was written with AI assistance (Claude), disclosed per course policy.
 
 LETTERS = string.ascii_letters
 DIGITS = string.digits
