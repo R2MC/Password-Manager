@@ -1,0 +1,5 @@
+You need to install PyQt6. Here is the terminal command for that:
+pip install PyQt6
+
+To run this program, use the main Python file to run the function:  
+python main.py
